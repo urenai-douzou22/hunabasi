@@ -53,6 +53,14 @@
     .card p { margin:0 0 14px; color:#607183; font-size:13px; line-height:1.9; }
     .photo-link { color:var(--red); font-size:11px; font-weight:700; border-bottom:1px solid currentColor; }
 
+    .map-section { padding:86px 5vw 100px; background:var(--paper); }
+    .map-inner { max-width:1180px; margin:auto; }
+    .map-section .section-head { margin-bottom:38px; }
+    .map-wrap { position:relative; height:480px; overflow:hidden; border:1px solid #d9dfdf; border-radius:2px 70px 2px 2px; background:#dfe8e5; }
+    .map-wrap iframe { width:100%; height:100%; border:0; }
+    .map-note { display:flex; justify-content:space-between; gap:20px; margin-top:16px; color:#607183; font-size:12px; }
+    .map-note a { color:var(--red); border-bottom:1px solid currentColor; }
+
     .banner { height:430px; display:grid; place-items:center; text-align:center; color:white; position:relative; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=1600") center/cover no-repeat; }
     .banner::before { content:""; position:absolute; inset:0; background:rgba(23,50,77,.38); }
     .banner-content { position:relative; }
@@ -71,6 +79,7 @@
       .intro-image { margin:0 24px 64px; min-height:310px; border-radius:2px 70px 2px 2px; }
       .spots { padding:64px 20px 70px; } .section-head h2 { font-size:38px; } .view-all { display:none; }
       .cards { grid-template-columns:1fr; } .card-img { height:230px; }
+      .map-section { padding:64px 20px 70px; } .map-wrap { height:380px; border-radius:2px 40px 2px 2px; } .map-note { flex-direction:column; }
       footer { min-height:180px; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; } footer p { text-align:left; }
     }
   </style>
@@ -78,7 +87,7 @@
 <body>
   <header>
     <a class="logo" href="#">FUNABASHI</a>
-    <nav><a href="#about">船橋について</a><a href="#spots">見る・食べる</a><a href="#access">アクセス</a></nav>
+    <nav><a href="#about">船橋について</a><a href="#spots">見る・食べる</a><a href="#map">地図</a><a href="#access">アクセス</a></nav>
     <div class="menu">MENU</div>
   </header>
   <main>
@@ -97,6 +106,17 @@
         <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">RIVERSIDE</div><h3>三番瀬海浜公園</h3><p>東京湾を望む広い芝生と砂浜。潮風と水平線が広がる船橋の海。</p><a class="photo-link" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener">画像・ライセンスを見る</a></div></article>
       </div>
     </section>
+
+    <section class="map-section" id="map">
+      <div class="map-inner">
+        <div class="section-head"><div><div class="kicker">MAP</div><h2>船橋を、地図で見る。</h2></div></div>
+        <div class="map-wrap">
+          <iframe title="船橋市周辺の地図" src="https://www.openstreetmap.org/export/embed.html?bbox=139.9420%2C35.6580%2C140.0600%2C35.7540&amp;layer=mapnik&amp;marker=35.7010%2C139.9850" loading="lazy"></iframe>
+        </div>
+        <div class="map-note"><span>船橋駅周辺を中心に、アンデルセン公園・三番瀬海浜公園へ。</span><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=13/35.7010/139.9850" target="_blank" rel="noopener">大きな地図で見る →</a></div>
+      </div>
+    </section>
+
     <section class="banner" id="access"><div class="banner-content"><div class="kicker" style="color:white">GET AWAY</div><h2>週末、船橋へ。</h2><a href="#">アクセスを見る</a></div></section>
   </main>
   <footer><a class="logo" href="#">FUNABASHI</a><p>写真：Wikimedia Commons<br>© 2026 FUNABASHI CITY GUIDE</p></footer>
