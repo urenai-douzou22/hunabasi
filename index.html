@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>船橋へ。— FUNABASHI</title>
-  <meta name="description" content="東京湾の風と、緑と、人の温度。船橋の魅力を旅しながら見つける特設サイト。">
+  <meta name="description" content="東京湾の風と、緑と、人の温度。船橋のおすすめスポットとグルメを紹介します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
@@ -14,71 +14,72 @@
     html { scroll-behavior:smooth; }
     body { margin:0; font-family:"Noto Sans JP",sans-serif; color:var(--ink); background:var(--paper); }
     a { color:inherit; text-decoration:none; }
-
     header { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; position:absolute; z-index:10; width:100%; color:white; }
     .logo { font-family:"Noto Serif JP",serif; font-weight:700; letter-spacing:.12em; font-size:20px; }
-    nav { display:flex; gap:34px; font-size:13px; font-weight:700; }
+    nav { display:flex; gap:26px; font-size:13px; font-weight:700; }
     .menu { display:none; }
-
     .hero { height:min(760px,92vh); min-height:620px; position:relative; overflow:hidden; display:flex; align-items:flex-end; background:#789cad; }
     .hero::before { content:""; position:absolute; inset:0; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/FUNABASHI.jpg?width=1800") center 58%/cover no-repeat; }
-    .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(10,42,65,.54),rgba(10,42,65,.05) 70%),linear-gradient(0deg,rgba(10,42,65,.38),transparent 55%); }
+    .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(10,42,65,.58),rgba(10,42,65,.08) 75%),linear-gradient(0deg,rgba(10,42,65,.42),transparent 58%); }
     .hero-inner { position:relative; z-index:2; width:100%; padding:0 7vw 82px; color:white; }
     .eyebrow { display:flex; align-items:center; gap:12px; font-size:12px; letter-spacing:.28em; margin-bottom:16px; }
     .eyebrow::before { content:""; width:38px; height:1px; background:white; }
     h1 { margin:0; font-family:"Noto Serif JP",serif; font-size:clamp(58px,8vw,116px); line-height:1.05; letter-spacing:.05em; text-shadow:0 3px 24px rgba(0,0,0,.12); }
     .hero-sub { margin:18px 0 0 6px; font-size:16px; letter-spacing:.16em; }
-
     .intro { display:grid; grid-template-columns:1fr 1fr; min-height:500px; }
     .intro-copy { padding:92px 8vw 76px 7vw; }
     .kicker { color:var(--red); font-size:12px; font-weight:900; letter-spacing:.22em; }
     .intro h2 { margin:24px 0 30px; font-family:"Noto Serif JP",serif; font-size:clamp(38px,5vw,66px); line-height:1.45; letter-spacing:.03em; }
     .intro p { max-width:520px; line-height:2.15; font-size:15px; }
-    .intro-image { margin:54px 5vw 54px 0; border-radius:2px 120px 2px 2px; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Hunabashi_Andersen_Park_Fusha.JPG?width=1200") center/cover no-repeat; }
-
+    .intro-image { margin:54px 5vw 54px 0; border-radius:2px 120px 2px 2px; min-height:350px; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Hunabashi_Andersen_Park_Fusha.JPG?width=1200") center/cover no-repeat; }
     .spots { background:var(--sand); padding:86px 5vw 100px; }
+    .food-section { background:#fff; padding:86px 5vw 100px; }
     .section-head { display:flex; align-items:end; justify-content:space-between; max-width:1180px; margin:0 auto 38px; }
-    .section-head h2 { margin:10px 0 0; font-family:"Noto Serif JP",serif; font-size:48px; }
-    .view-all { border-bottom:1px solid var(--ink); padding-bottom:5px; font-size:13px; font-weight:700; }
-    .cards { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
-    .card { background:white; overflow:hidden; transition:.25s; }
-    .card:hover { transform:translateY(-6px); box-shadow:0 16px 34px rgba(23,50,77,.10); }
-    .card-img { height:260px; background-size:cover; background-position:center; }
-    .card:nth-child(1) .card-img { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/FUNABASHI.jpg?width=800"); }
-    .card:nth-child(2) .card-img { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Funabashi_Andersen_Park_-_Community_center.jpg?width=800"); }
-    .card:nth-child(3) .card-img { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=800"); }
-    .card-body { padding:26px 28px 30px; }
+    .section-head h2 { margin:10px 0 0; font-family:"Noto Serif JP",serif; font-size:clamp(34px,4vw,48px); }
+    .section-lead { max-width:1180px; margin:-20px auto 32px; color:#607183; font-size:14px; line-height:1.9; }
+    .cards { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px; }
+    .card { background:white; overflow:hidden; transition:transform .25s,box-shadow .25s; box-shadow:0 4px 18px rgba(23,50,77,.05); }
+    .food-section .card { border:1px solid #e8e4dc; }
+    .card:hover { transform:translateY(-5px); box-shadow:0 16px 34px rgba(23,50,77,.12); }
+    .card-img { height:210px; background-size:cover; background-position:center; background-color:#dbe7e2; }
+    .spot-1 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Funabashi_Andersen_Park_-_Community_center.jpg?width=900"); }
+    .spot-2 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=900"); }
+    .spot-3 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/FUNABASHI.jpg?width=900"); }
+    .spot-4 { background:linear-gradient(145deg,#d9e3d2,#8aa27b 55%,#526d5b); }
+    .spot-5 { background:linear-gradient(145deg,#e7d8bd,#b38a6b 55%,#67534d); }
+    .spot-6 { background:linear-gradient(145deg,#c8e0e4,#74a7b3 55%,#345d71); }
+    .food-1 { background:linear-gradient(145deg,#f3d9b2,#d39457 55%,#875331); }
+    .food-2 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=900"); }
+    .food-3 { background:linear-gradient(145deg,#d4e4cb,#88a978 55%,#526d5b); }
+    .card-body { padding:24px 26px 28px; }
     .tag { color:var(--red); font-size:11px; font-weight:900; letter-spacing:.16em; }
-    .card h3 { margin:12px 0 12px; font-family:"Noto Serif JP",serif; font-size:24px; }
-    .card p { margin:0 0 14px; color:#607183; font-size:13px; line-height:1.9; }
-    .photo-link { color:var(--red); font-size:11px; font-weight:700; border-bottom:1px solid currentColor; }
-
+    .card h3 { margin:11px 0 10px; font-family:"Noto Serif JP",serif; font-size:22px; }
+    .card p { min-height:52px; margin:0 0 16px; color:#607183; font-size:13px; line-height:1.9; }
+    .card-link { display:inline-block; color:var(--red); font-size:12px; font-weight:700; border-bottom:1px solid currentColor; padding-bottom:3px; }
     .map-section { padding:86px 5vw 100px; background:var(--paper); }
     .map-inner { max-width:1180px; margin:auto; }
-    .map-section .section-head { margin-bottom:38px; }
+    .map-section .section-head { margin-bottom:30px; }
     .map-wrap { position:relative; height:480px; overflow:hidden; border:1px solid #d9dfdf; border-radius:2px 70px 2px 2px; background:#dfe8e5; }
     .map-wrap iframe { width:100%; height:100%; border:0; }
     .map-note { display:flex; justify-content:space-between; gap:20px; margin-top:16px; color:#607183; font-size:12px; }
     .map-note a { color:var(--red); border-bottom:1px solid currentColor; }
-
     .banner { height:430px; display:grid; place-items:center; text-align:center; color:white; position:relative; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=1600") center/cover no-repeat; }
-    .banner::before { content:""; position:absolute; inset:0; background:rgba(23,50,77,.38); }
+    .banner::before { content:""; position:absolute; inset:0; background:rgba(23,50,77,.48); }
     .banner-content { position:relative; }
     .banner h2 { margin:12px 0 24px; font-family:"Noto Serif JP",serif; font-size:clamp(36px,5vw,58px); }
     .banner a { display:inline-block; border:1px solid white; padding:14px 28px; font-size:12px; letter-spacing:.12em; transition:.2s; }
     .banner a:hover { background:white; color:var(--ink); }
-
     footer { background:var(--ink); color:white; min-height:150px; display:flex; align-items:center; justify-content:space-between; padding:24px 5vw; }
     footer .logo { font-size:24px; }
-    footer p { color:#c6d1d9; font-size:11px; text-align:right; }
-
+    footer p { color:#c6d1d9; font-size:11px; text-align:right; line-height:1.8; }
+    @media(max-width:900px) { nav { gap:14px; font-size:12px; } .cards { gap:16px; } .card-body { padding:20px; } }
     @media(max-width:760px) {
       header { height:64px; } nav { display:none; } .menu { display:block; letter-spacing:.12em; }
       .hero { min-height:560px; height:82vh; } .hero-inner { padding:0 24px 52px; } .hero-sub { font-size:13px; }
-      .intro { grid-template-columns:1fr; } .intro-copy { padding:64px 24px 48px; } .intro h2 { font-size:38px; }
-      .intro-image { margin:0 24px 64px; min-height:310px; border-radius:2px 70px 2px 2px; }
-      .spots { padding:64px 20px 70px; } .section-head h2 { font-size:38px; } .view-all { display:none; }
-      .cards { grid-template-columns:1fr; } .card-img { height:230px; }
+      .intro { grid-template-columns:1fr; } .intro-copy { padding:64px 24px 40px; } .intro h2 { font-size:38px; }
+      .intro-image { margin:0 24px 56px; min-height:280px; border-radius:2px 70px 2px 2px; }
+      .spots,.food-section { padding:64px 20px 70px; } .section-head h2 { font-size:36px; } .section-lead { margin:-16px auto 26px; }
+      .cards { grid-template-columns:1fr; gap:18px; } .card-img { height:220px; } .card p { min-height:0; }
       .map-section { padding:64px 20px 70px; } .map-wrap { height:380px; border-radius:2px 40px 2px 2px; } .map-note { flex-direction:column; }
       footer { min-height:180px; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; } footer p { text-align:left; }
     }
@@ -87,38 +88,40 @@
 <body>
   <header>
     <a class="logo" href="#">FUNABASHI</a>
-    <nav><a href="#about">船橋について</a><a href="#spots">見る・食べる</a><a href="#map">地図</a><a href="#access">アクセス</a></nav>
+    <nav><a href="#about">船橋について</a><a href="#spots">おすすめスポット</a><a href="#food">食べる</a><a href="#map">地図</a><a href="#access">アクセス</a></nav>
     <div class="menu">MENU</div>
   </header>
   <main>
-    <section class="hero">
-      <div class="hero-inner"><div class="eyebrow">千葉県・船橋市</div><h1>船橋へ。</h1><p class="hero-sub">東京湾の風と、緑と、人の温度。</p></div>
-    </section>
+    <section class="hero"><div class="hero-inner"><div class="eyebrow">千葉県・船橋市</div><h1>船橋へ。</h1><p class="hero-sub">東京湾の風と、緑と、人の温度。</p></div></section>
     <section class="intro" id="about">
-      <div class="intro-copy"><div class="kicker">DISCOVER FUNABASHI</div><h2>日常を、少し<br>遠くから見る。</h2><p>都心からひと駅分だけ離れると、街の景色は穏やかにほどけていく。アンデルセン公園の緑、三番瀬の広い海、そして人々の笑顔。船橋の好きな景色を、ゆっくり探してみませんか。</p></div>
-      <div class="intro-image" role="img" aria-label="ふなばしアンデルセン公園の風車"></div>
+      <div class="intro-copy"><div class="kicker">DISCOVER FUNABASHI</div><h2>日常を、少し<br>遠くから見る。</h2><p>都心からほど近い船橋には、海辺の自然や緑豊かな公園、歴史ある寺社、地元の市場があります。街歩きの合間には、船橋ならではの海の幸や梨も楽しんでみてください。</p></div>
+      <div class="intro-image" role="img" aria-label="ふなばしアンデルセン公園"></div>
     </section>
     <section class="spots" id="spots">
-      <div class="section-head"><div><div class="kicker">SPOTS</div><h2>船橋のすきま。</h2></div><a class="view-all" href="#">すべて見る →</a></div>
+      <div class="section-head"><div><div class="kicker">SIGHTSEEING</div><h2>船橋のおすすめスポット 6選</h2></div></div>
+      <p class="section-lead">海辺の自然から歴史ある寺社まで、船橋らしさに出会える場所を集めました。開園日・イベントなどは訪問前に公式情報をご確認ください。</p>
       <div class="cards">
-        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">STATION</div><h3>船橋駅周辺</h3><p>商店街とショッピング街が広がる、船橋のにぎわいを感じる入口。</p><a class="photo-link" href="https://commons.wikimedia.org/wiki/File:FUNABASHI.jpg" target="_blank" rel="noopener">画像・ライセンスを見る</a></div></article>
-        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">PARK</div><h3>アンデルセン公園</h3><p>季節の花と芝生、童話の世界を思わせる広い緑の公園。</p><a class="photo-link" href="https://commons.wikimedia.org/wiki/File:Funabashi_Andersen_Park_-_Community_center.jpg" target="_blank" rel="noopener">画像・ライセンスを見る</a></div></article>
-        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">RIVERSIDE</div><h3>三番瀬海浜公園</h3><p>東京湾を望む広い芝生と砂浜。潮風と水平線が広がる船橋の海。</p><a class="photo-link" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener">画像・ライセンスを見る</a></div></article>
+        <article class="card"><div class="card-img spot-1" role="img" aria-label="ふなばしアンデルセン公園"></div><div class="card-body"><div class="tag">PARK</div><h3>ふなばしアンデルセン公園</h3><p>季節の花や風車、アスレチックなどを楽しめる、家族にも人気の公園。</p><a class="card-link" href="https://www.park-funabashi.or.jp/and/" target="_blank" rel="noopener">公式サイトを見る ↗</a></div></article>
+        <article class="card"><div class="card-img spot-2" role="img" aria-label="ふなばし三番瀬海浜公園"></div><div class="card-body"><div class="tag">SEASIDE</div><h3>ふなばし三番瀬海浜公園</h3><p>東京湾の干潟や海辺の景色に親しめる自然スポット。潮干狩りは開催時期を確認して。</p><a class="card-link" href="https://www.sambanze.jp/" target="_blank" rel="noopener">公式サイトを見る ↗</a></div></article>
+        <article class="card"><div class="card-img spot-3" role="img" aria-label="船橋駅周辺の街並み"></div><div class="card-body"><div class="tag">CITY</div><h3>船橋駅周辺</h3><p>商店街や商業施設が集まる街の中心。散策や買い物の拠点にぴったり。</p><a class="card-link" href="https://commons.wikimedia.org/wiki/File:FUNABASHI.jpg" target="_blank" rel="noopener">写真情報を見る ↗</a></div></article>
+        <article class="card"><div class="card-img spot-4" role="img" aria-label="船橋大神宮"></div><div class="card-body"><div class="tag">SHRINE</div><h3>船橋大神宮（意富比神社）</h3><p>地域に親しまれてきた歴史ある神社。境内をゆっくり歩いて、街の歴史に触れよう。</p><a class="card-link" href="https://www.funabashi-kankou.com/temple-shrine/ofunihijinja/" target="_blank" rel="noopener">観光協会の紹介 ↗</a></div></article>
+        <article class="card"><div class="card-img spot-5" role="img" aria-label="中山法華経寺"></div><div class="card-body"><div class="tag">HISTORY</div><h3>中山法華経寺</h3><p>五重塔などの歴史的建造物が見どころ。参道や周辺の街並みも楽しめます。</p><a class="card-link" href="https://www.funabashi-kankou.com/spot/hokekyoji/" target="_blank" rel="noopener">観光協会の紹介 ↗</a></div></article>
+        <article class="card"><div class="card-img spot-6" role="img" aria-label="船橋港親水公園"></div><div class="card-body"><div class="tag">WATERFRONT</div><h3>船橋港親水公園</h3><p>港に面した開放的な公園。海辺の散歩や夕景を楽しみたいときにおすすめ。</p><a class="card-link" href="https://maruchiba.jp/spot/detail_10494.html" target="_blank" rel="noopener">千葉県観光サイトを見る ↗</a></div></article>
       </div>
     </section>
-
-    <section class="map-section" id="map">
-      <div class="map-inner">
-        <div class="section-head"><div><div class="kicker">MAP</div><h2>船橋を、地図で見る。</h2></div></div>
-        <div class="map-wrap">
-          <iframe title="船橋市周辺の地図" src="https://www.openstreetmap.org/export/embed.html?bbox=139.9420%2C35.6580%2C140.0600%2C35.7540&amp;layer=mapnik&amp;marker=35.7010%2C139.9850" loading="lazy"></iframe>
-        </div>
-        <div class="map-note"><span>船橋駅周辺を中心に、アンデルセン公園・三番瀬海浜公園へ。</span><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=13/35.7010/139.9850" target="_blank" rel="noopener">大きな地図で見る →</a></div>
+    <section class="food-section" id="food">
+      <div class="section-head"><div><div class="kicker">LOCAL FOOD</div><h2>船橋で食べたい、おいしい寄り道。</h2></div></div>
+      <p class="section-lead">市場の新鮮な食材や東京湾の海の幸、船橋の梨など、地元の味を探してみましょう。営業時間・開催日は各公式サイトでご確認ください。</p>
+      <div class="cards">
+        <article class="card"><div class="card-img food-1" role="img" aria-label="船橋市地方卸売市場の食材"></div><div class="card-body"><div class="tag">MARKET GOURMET</div><h3>船橋市地方卸売市場</h3><p>市場ならではの活気と、魚介や青果を使った食事を楽しめるスポット。営業日や店舗情報を確認して訪問を。</p><a class="card-link" href="https://www.funabashi-ichiba.jp/" target="_blank" rel="noopener">市場公式サイトを見る ↗</a></div></article>
+        <article class="card"><div class="card-img food-2" role="img" aria-label="船橋漁港と東京湾の海の幸"></div><div class="card-body"><div class="tag">FISHERMEN'S MARKET</div><h3>船橋漁港の朝市</h3><p>漁港の雰囲気と地元の海の幸に出会える朝市。開催日や出店内容は公式情報でご確認ください。</p><a class="card-link" href="https://www.funabashi-cc.com/asamarket/" target="_blank" rel="noopener">朝市の案内を見る ↗</a></div></article>
+        <article class="card"><div class="card-img food-3" role="img" aria-label="船橋の梨など地元の味"></div><div class="card-body"><div class="tag">LOCAL SPECIALTY</div><h3>船橋の梨・ふなばしセレクション</h3><p>みずみずしい梨や地元の魅力が詰まった認証品をチェック。旬の時期や販売場所も確認できます。</p><a class="card-link" href="https://www.city.funabashi.lg.jp/shisei/keizai/002/p001935.html" target="_blank" rel="noopener">市の認証品紹介を見る ↗</a></div></article>
+        <article class="card"><div class="card-img food-3" role="img" aria-label="ららぽーとTOKYO-BAYの飲食店"></div><div class="card-body"><div class="tag">RESTAURANTS</div><h3>ららぽーとTOKYO-BAY</h3><p>さまざまなジャンルのレストランやカフェが集まる大型商業施設。食事や休憩にも便利です。</p><a class="card-link" href="https://mitsui-shopping-park.com/gourmet/lalaport/tokyo-bay/" target="_blank" rel="noopener">公式グルメガイドを見る ↗</a></div></article>
       </div>
     </section>
-
-    <section class="banner" id="access"><div class="banner-content"><div class="kicker" style="color:white">GET AWAY</div><h2>週末、船橋へ。</h2><a href="#">アクセスを見る</a></div></section>
+    <section class="map-section" id="map"><div class="map-inner"><div class="section-head"><div><div class="kicker">MAP</div><h2>船橋を、地図で見る。</h2></div></div><div class="map-wrap"><iframe title="船橋市周辺の地図" src="https://www.openstreetmap.org/export/embed.html?bbox=139.9420%2C35.6580%2C140.0600%2C35.7540&amp;layer=mapnik&amp;marker=35.7010%2C139.9850" loading="lazy"></iframe></div><div class="map-note"><span>船橋駅周辺を中心に表示しています。</span><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=12/35.7010/139.9850" target="_blank" rel="noopener">大きな地図で見る ↗</a></div></div></section>
+    <section class="banner" id="access"><div class="banner-content"><div class="kicker" style="color:white">SEE YOU IN FUNABASHI</div><h2>週末、船橋へ。</h2><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=12/35.7010/139.9850" target="_blank" rel="noopener">地図・アクセスを見る</a></div></section>
   </main>
-  <footer><a class="logo" href="#">FUNABASHI</a><p>写真：Wikimedia Commons<br>© 2026 FUNABASHI CITY GUIDE</p></footer>
+  <footer><a class="logo" href="#">FUNABASHI</a><p>施設情報は各公式サイトをご確認ください。<br>写真：Wikimedia Commons<br>© 2026 FUNABASHI CITY GUIDE</p></footer>
 </body>
 </html>
