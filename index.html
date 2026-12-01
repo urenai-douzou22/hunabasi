@@ -1,1 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>船橋へ。— FUNABASHI</title>
+  <meta name="description" content="東京湾の風と、緑と、人の温度。船橋の魅力を旅しながら見つける特設サイト。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#17324d; --sea:#5b9db4; --sand:#f3eee3; --red:#c94e3b; --paper:#fbfaf6; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"Noto Sans JP",sans-serif; color:var(--ink); background:var(--paper); }
+    a { color:inherit; text-decoration:none; }
 
+    header { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; position:absolute; z-index:10; width:100%; color:white; }
+    .logo { font-family:"Noto Serif JP",serif; font-weight:700; letter-spacing:.12em; font-size:20px; }
+    nav { display:flex; gap:34px; font-size:13px; font-weight:700; }
+    .menu { display:none; }
+
+    .hero { height:min(760px,92vh); min-height:620px; position:relative; overflow:hidden; display:flex; align-items:flex-end; background:#789cad; }
+    .hero::before { content:""; position:absolute; inset:0; background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=88") center 58%/cover; filter:saturate(.78) contrast(.92); transform:scale(1.02); }
+    .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(10,42,65,.54),rgba(10,42,65,.05) 70%),linear-gradient(0deg,rgba(10,42,65,.38),transparent 55%); }
+    .hero-inner { position:relative; z-index:2; width:100%; padding:0 7vw 82px; color:white; }
+    .eyebrow { display:flex; align-items:center; gap:12px; font-size:12px; letter-spacing:.28em; margin-bottom:16px; }
+    .eyebrow::before { content:""; width:38px; height:1px; background:white; }
+    h1 { margin:0; font-family:"Noto Serif JP",serif; font-size:clamp(58px,8vw,116px); line-height:1.05; letter-spacing:.05em; text-shadow:0 3px 24px rgba(0,0,0,.12); }
+    .hero-sub { margin:18px 0 0 6px; font-size:16px; letter-spacing:.16em; }
+
+    .intro { display:grid; grid-template-columns:1fr 1fr; min-height:500px; }
+    .intro-copy { padding:92px 8vw 76px 7vw; }
+    .kicker { color:var(--red); font-size:12px; font-weight:900; letter-spacing:.22em; }
+    .intro h2 { margin:24px 0 30px; font-family:"Noto Serif JP",serif; font-size:clamp(38px,5vw,66px); line-height:1.45; letter-spacing:.03em; }
+    .intro p { max-width:520px; line-height:2.15; font-size:15px; }
+    .intro-image { margin:54px 5vw 54px 0; border-radius:2px 120px 2px 2px; background:url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85") center/cover; min-height:392px; }
+
+    .spots { background:var(--sand); padding:86px 5vw 100px; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; max-width:1180px; margin:0 auto 38px; }
+    .section-head h2 { margin:10px 0 0; font-family:"Noto Serif JP",serif; font-size:48px; }
+    .view-all { border-bottom:1px solid var(--ink); padding-bottom:5px; font-size:13px; font-weight:700; }
+    .cards { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+    .card { background:white; overflow:hidden; transition:.25s; }
+    .card:hover { transform:translateY(-6px); box-shadow:0 16px 34px rgba(23,50,77,.10); }
+    .card-img { height:260px; background-size:cover; background-position:center; }
+    .card:nth-child(1) .card-img { background-image:url("https://images.unsplash.com/photo-1528164344705-47542687000d?auto=format&fit=crop&w=800&q=85"); }
+    .card:nth-child(2) .card-img { background-image:url("https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=85"); }
+    .card:nth-child(3) .card-img { background-image:url("https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=800&q=85"); }
+    .card-body { padding:26px 28px 30px; }
+    .tag { color:var(--red); font-size:11px; font-weight:900; letter-spacing:.16em; }
+    .card h3 { margin:12px 0 12px; font-family:"Noto Serif JP",serif; font-size:24px; }
+    .card p { margin:0; color:#607183; font-size:13px; line-height:1.9; }
+
+    .banner { height:430px; display:grid; place-items:center; text-align:center; color:white; position:relative; background:url("https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1800&q=85") center/cover fixed; }
+    .banner::before { content:""; position:absolute; inset:0; background:rgba(23,50,77,.48); }
+    .banner-content { position:relative; }
+    .banner h2 { margin:12px 0 24px; font-family:"Noto Serif JP",serif; font-size:clamp(36px,5vw,58px); }
+    .banner a { display:inline-block; border:1px solid white; padding:14px 28px; font-size:12px; letter-spacing:.12em; transition:.2s; }
+    .banner a:hover { background:white; color:var(--ink); }
+
+    footer { background:var(--ink); color:white; height:150px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; }
+    footer .logo { font-size:24px; }
+    footer p { color:#c6d1d9; font-size:11px; }
+
+    @media(max-width:760px) {
+      header { height:64px; } nav { display:none; } .menu { display:block; letter-spacing:.12em; }
+      .hero { min-height:560px; height:82vh; }
+      .hero-inner { padding:0 24px 52px; }
+      .hero-sub { font-size:13px; }
+      .intro { grid-template-columns:1fr; }
+      .intro-copy { padding:64px 24px 48px; }
+      .intro h2 { font-size:38px; }
+      .intro-image { margin:0 24px 64px; min-height:310px; border-radius:2px 70px 2px 2px; }
+      .spots { padding:64px 20px 70px; }
+      .section-head h2 { font-size:38px; }
+      .view-all { display:none; }
+      .cards { grid-template-columns:1fr; }
+      .card-img { height:230px; }
+      .banner { background-attachment:scroll; }
+      footer { height:180px; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="logo" href="#">FUNABASHI</a>
+    <nav><a href="#about">船橋について</a><a href="#spots">見る・食べる</a><a href="#access">アクセス</a></nav>
+    <div class="menu">MENU</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="eyebrow">千葉県・船橋市</div>
+        <h1>船橋へ。</h1>
+        <p class="hero-sub">東京湾の風と、緑と、人の温度。</p>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="intro-copy">
+        <div class="kicker">DISCOVER FUNABASHI</div>
+        <h2>日常を、少し<br>遠くから見る。</h2>
+        <p>都心からひと駅分だけ離れると、街の景色は穏やかにほどけていく。港の風、地元の市場、緑豊かな公園。そして何より、何気ない人々の笑顔。船橋には、旅先らしい発見と、帰りたくなる温度がある。</p>
+      </div>
+      <div class="intro-image" role="img" aria-label="緑豊かな自然の風景"></div>
+    </section>
+
+    <section class="spots" id="spots">
+      <div class="section-head">
+        <div><div class="kicker">SPOTS</div><h2>船橋のすきま。</h2></div>
+        <a class="view-all" href="#">すべて見る →</a>
+      </div>
+      <div class="cards">
+        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">MARKET</div><h3>朝市のにぎわい</h3><p>旬の味と、毎朝の挨拶。地元に愛される市場から船橋の朝を訪ねる。</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">PARK</div><h3>緑を歩く午後</h3><p>広い芝生と林の小径。季節の音と匂いをゆっくり感じる時間。</p></div></article>
+        <article class="card"><div class="card-img"></div><div class="card-body"><div class="tag">RIVERSIDE</div><h3>夕暮れの水辺</h3><p>海風を受けて流れる川。空が朱に染まる、その瞬間のために。</p></div></article>
+      </div>
+    </section>
+
+    <section class="banner" id="access">
+      <div class="banner-content">
+        <div class="kicker" style="color:white">GET AWAY</div>
+        <h2>週末、船橋へ。</h2>
+        <a href="#">アクセスを見る</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#">FUNABASHI</a>
+    <p>© 2026 FUNABASHI CITY GUIDE</p>
+  </footer>
+</body>
+</html>
