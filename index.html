@@ -4,9 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>船橋へ。— FUNABASHI</title>
-  <meta name="description" content="東京湾の風と、緑と、人の温度。船橋のおすすめスポットとグルメを紹介します。">
+  <meta name="description" content="東京湾の風と、緑と、人の温度。船橋のおすすめスポット、グルメ、豆知識を紹介します。">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet">
   <style>
     :root { --ink:#17324d; --sea:#5b9db4; --sand:#f3eee3; --red:#c94e3b; --paper:#fbfaf6; }
@@ -16,7 +18,7 @@
     a { color:inherit; text-decoration:none; }
     header { height:72px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; position:absolute; z-index:10; width:100%; color:white; }
     .logo { font-family:"Noto Serif JP",serif; font-weight:700; letter-spacing:.12em; font-size:20px; }
-    nav { display:flex; gap:26px; font-size:13px; font-weight:700; }
+    nav { display:flex; gap:22px; font-size:13px; font-weight:700; }
     .menu { display:none; }
     .hero { height:min(760px,92vh); min-height:620px; position:relative; overflow:hidden; display:flex; align-items:flex-end; background:#789cad; }
     .hero::before { content:""; position:absolute; inset:0; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/FUNABASHI.jpg?width=1800") center 58%/cover no-repeat; }
@@ -34,6 +36,7 @@
     .intro-image { margin:54px 5vw 54px 0; border-radius:2px 120px 2px 2px; min-height:350px; background:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Hunabashi_Andersen_Park_Fusha.JPG?width=1200") center/cover no-repeat; }
     .spots { background:var(--sand); padding:86px 5vw 100px; }
     .food-section { background:#fff; padding:86px 5vw 100px; }
+    .facts-section { background:#e9f0ed; padding:86px 5vw 100px; }
     .section-head { display:flex; align-items:end; justify-content:space-between; max-width:1180px; margin:0 auto 38px; }
     .section-head h2 { margin:10px 0 0; font-family:"Noto Serif JP",serif; font-size:clamp(34px,4vw,48px); }
     .section-lead { max-width:1180px; margin:-20px auto 32px; color:#607183; font-size:14px; line-height:1.9; }
@@ -45,17 +48,25 @@
     .spot-1 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Funabashi_Andersen_Park_-_Community_center.jpg?width=900"); }
     .spot-2 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=900"); }
     .spot-3 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/FUNABASHI.jpg?width=900"); }
-    .spot-4 { background:linear-gradient(145deg,#d9e3d2,#8aa27b 55%,#526d5b); }
-    .spot-5 { background:linear-gradient(145deg,#e7d8bd,#b38a6b 55%,#67534d); }
-    .spot-6 { background:linear-gradient(145deg,#c8e0e4,#74a7b3 55%,#345d71); }
-    .food-1 { background:linear-gradient(145deg,#f3d9b2,#d39457 55%,#875331); }
+    .spot-4 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Oohi-jinja_%28Funabashi%29_Kaguraden.jpg?width=900"); }
+    .spot-5 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Hokekyoji_Pagoda.jpg?width=900"); }
+    .spot-6 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=900"); }
+    .food-1 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E5%A0%B4%E5%8D%B8%E5%A3%B2%E5%A0%B4%E6%A3%9F.jpg?width=900"); }
     .food-2 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg?width=900"); }
-    .food-3 { background:linear-gradient(145deg,#d4e4cb,#88a978 55%,#526d5b); }
+    .food-3 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Nashi_pear_%28Pyrus_pyrifolia%29_on_tree.JPG?width=900"); }
+    .food-4 { background-image:url("https://commons.wikimedia.org/wiki/Special:Redirect/file/LaLaport_TOKYO-BAY.jpg?width=900"); }
     .card-body { padding:24px 26px 28px; }
     .tag { color:var(--red); font-size:11px; font-weight:900; letter-spacing:.16em; }
     .card h3 { margin:11px 0 10px; font-family:"Noto Serif JP",serif; font-size:22px; }
     .card p { min-height:52px; margin:0 0 16px; color:#607183; font-size:13px; line-height:1.9; }
     .card-link { display:inline-block; color:var(--red); font-size:12px; font-weight:700; border-bottom:1px solid currentColor; padding-bottom:3px; }
+    .photo-credit { display:block; margin-top:12px; color:#607183; font-size:10px; line-height:1.6; text-decoration:underline; text-underline-offset:2px; }
+    .facts { max-width:1180px; margin:auto; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+    .fact { position:relative; background:rgba(255,255,255,.82); padding:26px 28px 26px 68px; border-radius:2px 34px 2px 2px; }
+    .fact-number { position:absolute; top:24px; left:26px; color:var(--red); font:700 14px "Noto Serif JP",serif; }
+    .fact h3 { margin:0 0 10px; font:700 20px "Noto Serif JP",serif; }
+    .fact p { margin:0 0 12px; color:#607183; font-size:13px; line-height:1.9; }
+    .fact a { color:var(--red); font-size:12px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
     .map-section { padding:86px 5vw 100px; background:var(--paper); }
     .map-inner { max-width:1180px; margin:auto; }
     .map-section .section-head { margin-bottom:30px; }
@@ -72,14 +83,15 @@
     footer { background:var(--ink); color:white; min-height:150px; display:flex; align-items:center; justify-content:space-between; padding:24px 5vw; }
     footer .logo { font-size:24px; }
     footer p { color:#c6d1d9; font-size:11px; text-align:right; line-height:1.8; }
-    @media(max-width:900px) { nav { gap:14px; font-size:12px; } .cards { gap:16px; } .card-body { padding:20px; } }
+    @media(max-width:900px) { nav { gap:12px; font-size:11px; } .cards { gap:16px; } .card-body { padding:20px; } }
     @media(max-width:760px) {
       header { height:64px; } nav { display:none; } .menu { display:block; letter-spacing:.12em; }
       .hero { min-height:560px; height:82vh; } .hero-inner { padding:0 24px 52px; } .hero-sub { font-size:13px; }
       .intro { grid-template-columns:1fr; } .intro-copy { padding:64px 24px 40px; } .intro h2 { font-size:38px; }
       .intro-image { margin:0 24px 56px; min-height:280px; border-radius:2px 70px 2px 2px; }
-      .spots,.food-section { padding:64px 20px 70px; } .section-head h2 { font-size:36px; } .section-lead { margin:-16px auto 26px; }
+      .spots,.food-section,.facts-section { padding:64px 20px 70px; } .section-head h2 { font-size:34px; } .section-lead { margin:-16px auto 26px; }
       .cards { grid-template-columns:1fr; gap:18px; } .card-img { height:220px; } .card p { min-height:0; }
+      .facts { grid-template-columns:1fr; gap:14px; } .fact { padding:23px 22px 23px 60px; } .fact-number { left:22px; top:22px; }
       .map-section { padding:64px 20px 70px; } .map-wrap { height:380px; border-radius:2px 40px 2px 2px; } .map-note { flex-direction:column; }
       footer { min-height:180px; flex-direction:column; align-items:flex-start; justify-content:center; gap:18px; } footer p { text-align:left; }
     }
@@ -88,40 +100,51 @@
 <body>
   <header>
     <a class="logo" href="#">FUNABASHI</a>
-    <nav><a href="#about">船橋について</a><a href="#spots">おすすめスポット</a><a href="#food">食べる</a><a href="#map">地図</a><a href="#access">アクセス</a></nav>
+    <nav><a href="#about">船橋について</a><a href="#spots">おすすめスポット</a><a href="#food">食べる</a><a href="#facts">豆知識</a><a href="#map">地図</a></nav>
     <div class="menu">MENU</div>
   </header>
   <main>
     <section class="hero"><div class="hero-inner"><div class="eyebrow">千葉県・船橋市</div><h1>船橋へ。</h1><p class="hero-sub">東京湾の風と、緑と、人の温度。</p></div></section>
     <section class="intro" id="about">
       <div class="intro-copy"><div class="kicker">DISCOVER FUNABASHI</div><h2>日常を、少し<br>遠くから見る。</h2><p>都心からほど近い船橋には、海辺の自然や緑豊かな公園、歴史ある寺社、地元の市場があります。街歩きの合間には、船橋ならではの海の幸や梨も楽しんでみてください。</p></div>
-      <div class="intro-image" role="img" aria-label="ふなばしアンデルセン公園"></div>
+      <div class="intro-image" role="img" aria-label="ふなばしアンデルセン公園の風車"></div>
     </section>
     <section class="spots" id="spots">
       <div class="section-head"><div><div class="kicker">SIGHTSEEING</div><h2>船橋のおすすめスポット 6選</h2></div></div>
       <p class="section-lead">海辺の自然から歴史ある寺社まで、船橋らしさに出会える場所を集めました。開園日・イベントなどは訪問前に公式情報をご確認ください。</p>
       <div class="cards">
-        <article class="card"><div class="card-img spot-1" role="img" aria-label="ふなばしアンデルセン公園"></div><div class="card-body"><div class="tag">PARK</div><h3>ふなばしアンデルセン公園</h3><p>季節の花や風車、アスレチックなどを楽しめる、家族にも人気の公園。</p><a class="card-link" href="https://www.park-funabashi.or.jp/and/" target="_blank" rel="noopener">公式サイトを見る ↗</a></div></article>
-        <article class="card"><div class="card-img spot-2" role="img" aria-label="ふなばし三番瀬海浜公園"></div><div class="card-body"><div class="tag">SEASIDE</div><h3>ふなばし三番瀬海浜公園</h3><p>東京湾の干潟や海辺の景色に親しめる自然スポット。潮干狩りは開催時期を確認して。</p><a class="card-link" href="https://www.sambanze.jp/" target="_blank" rel="noopener">公式サイトを見る ↗</a></div></article>
-        <article class="card"><div class="card-img spot-3" role="img" aria-label="船橋駅周辺の街並み"></div><div class="card-body"><div class="tag">CITY</div><h3>船橋駅周辺</h3><p>商店街や商業施設が集まる街の中心。散策や買い物の拠点にぴったり。</p><a class="card-link" href="https://commons.wikimedia.org/wiki/File:FUNABASHI.jpg" target="_blank" rel="noopener">写真情報を見る ↗</a></div></article>
-        <article class="card"><div class="card-img spot-4" role="img" aria-label="船橋大神宮"></div><div class="card-body"><div class="tag">SHRINE</div><h3>船橋大神宮（意富比神社）</h3><p>地域に親しまれてきた歴史ある神社。境内をゆっくり歩いて、街の歴史に触れよう。</p><a class="card-link" href="https://www.funabashi-kankou.com/temple-shrine/ofunihijinja/" target="_blank" rel="noopener">観光協会の紹介 ↗</a></div></article>
-        <article class="card"><div class="card-img spot-5" role="img" aria-label="中山法華経寺"></div><div class="card-body"><div class="tag">HISTORY</div><h3>中山法華経寺</h3><p>五重塔などの歴史的建造物が見どころ。参道や周辺の街並みも楽しめます。</p><a class="card-link" href="https://www.funabashi-kankou.com/spot/hokekyoji/" target="_blank" rel="noopener">観光協会の紹介 ↗</a></div></article>
-        <article class="card"><div class="card-img spot-6" role="img" aria-label="船橋港親水公園"></div><div class="card-body"><div class="tag">WATERFRONT</div><h3>船橋港親水公園</h3><p>港に面した開放的な公園。海辺の散歩や夕景を楽しみたいときにおすすめ。</p><a class="card-link" href="https://maruchiba.jp/spot/detail_10494.html" target="_blank" rel="noopener">千葉県観光サイトを見る ↗</a></div></article>
+        <article class="card"><div class="card-img spot-1" role="img" aria-label="ふなばしアンデルセン公園"></div><div class="card-body"><div class="tag">PARK</div><h3>ふなばしアンデルセン公園</h3><p>季節の花や風車、アスレチックなどを楽しめる、家族にも人気の公園。</p><a class="card-link" href="https://www.park-funabashi.or.jp/and/" target="_blank" rel="noopener">公式サイトを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Funabashi_Andersen_Park_-_Community_center.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img spot-2" role="img" aria-label="ふなばし三番瀬海浜公園"></div><div class="card-body"><div class="tag">SEASIDE</div><h3>ふなばし三番瀬海浜公園</h3><p>東京湾の干潟や海辺の景色に親しめる自然スポット。潮干狩りは開催時期を確認して。</p><a class="card-link" href="https://www.sambanze.jp/" target="_blank" rel="noopener">公式サイトを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img spot-3" role="img" aria-label="船橋駅周辺の街並み"></div><div class="card-body"><div class="tag">CITY</div><h3>船橋駅周辺</h3><p>商店街や商業施設が集まる街の中心。散策や買い物の拠点にぴったり。</p><a class="card-link" href="https://commons.wikimedia.org/wiki/File:FUNABASHI.jpg" target="_blank" rel="noopener">画像・ライセンスを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:FUNABASHI.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img spot-4" role="img" aria-label="船橋大神宮"></div><div class="card-body"><div class="tag">SHRINE</div><h3>船橋大神宮（意富比神社）</h3><p>地域に親しまれてきた歴史ある神社。境内をゆっくり歩いて、街の歴史に触れよう。</p><a class="card-link" href="https://www.funabashi-kankou.com/temple-shrine/ofunihijinja/" target="_blank" rel="noopener">観光協会の紹介 ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Oohi-jinja_(Funabashi)_Kaguraden.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img spot-5" role="img" aria-label="中山法華経寺の五重塔"></div><div class="card-body"><div class="tag">HISTORY</div><h3>中山法華経寺</h3><p>五重塔などの歴史的建造物が見どころ。参道や周辺の街並みも楽しめます。</p><a class="card-link" href="https://www.funabashi-kankou.com/spot/hokekyoji/" target="_blank" rel="noopener">観光協会の紹介 ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Hokekyoji_Pagoda.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img spot-6" role="img" aria-label="ふなばし三番瀬の海辺"></div><div class="card-body"><div class="tag">WATERFRONT</div><h3>船橋港親水公園</h3><p>港に面した開放的な公園。海辺の散歩や夕景を楽しみたいときにおすすめ。</p><a class="card-link" href="https://maruchiba.jp/spot/detail_10494.html" target="_blank" rel="noopener">千葉県観光サイトを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener">写真：三番瀬海浜公園（別スポットの風景）／Wikimedia Commons</a></div></article>
       </div>
     </section>
     <section class="food-section" id="food">
       <div class="section-head"><div><div class="kicker">LOCAL FOOD</div><h2>船橋で食べたい、おいしい寄り道。</h2></div></div>
       <p class="section-lead">市場の新鮮な食材や東京湾の海の幸、船橋の梨など、地元の味を探してみましょう。営業時間・開催日は各公式サイトでご確認ください。</p>
       <div class="cards">
-        <article class="card"><div class="card-img food-1" role="img" aria-label="船橋市地方卸売市場の食材"></div><div class="card-body"><div class="tag">MARKET GOURMET</div><h3>船橋市地方卸売市場</h3><p>市場ならではの活気と、魚介や青果を使った食事を楽しめるスポット。営業日や店舗情報を確認して訪問を。</p><a class="card-link" href="https://www.funabashi-ichiba.jp/" target="_blank" rel="noopener">市場公式サイトを見る ↗</a></div></article>
-        <article class="card"><div class="card-img food-2" role="img" aria-label="船橋漁港と東京湾の海の幸"></div><div class="card-body"><div class="tag">FISHERMEN'S MARKET</div><h3>船橋漁港の朝市</h3><p>漁港の雰囲気と地元の海の幸に出会える朝市。開催日や出店内容は公式情報でご確認ください。</p><a class="card-link" href="https://www.funabashi-cc.com/asamarket/" target="_blank" rel="noopener">朝市の案内を見る ↗</a></div></article>
-        <article class="card"><div class="card-img food-3" role="img" aria-label="船橋の梨など地元の味"></div><div class="card-body"><div class="tag">LOCAL SPECIALTY</div><h3>船橋の梨・ふなばしセレクション</h3><p>みずみずしい梨や地元の魅力が詰まった認証品をチェック。旬の時期や販売場所も確認できます。</p><a class="card-link" href="https://www.city.funabashi.lg.jp/shisei/keizai/002/p001935.html" target="_blank" rel="noopener">市の認証品紹介を見る ↗</a></div></article>
-        <article class="card"><div class="card-img food-3" role="img" aria-label="ららぽーとTOKYO-BAYの飲食店"></div><div class="card-body"><div class="tag">RESTAURANTS</div><h3>ららぽーとTOKYO-BAY</h3><p>さまざまなジャンルのレストランやカフェが集まる大型商業施設。食事や休憩にも便利です。</p><a class="card-link" href="https://mitsui-shopping-park.com/gourmet/lalaport/tokyo-bay/" target="_blank" rel="noopener">公式グルメガイドを見る ↗</a></div></article>
+        <article class="card"><div class="card-img food-1" role="img" aria-label="船橋市地方卸売市場"></div><div class="card-body"><div class="tag">MARKET GOURMET</div><h3>船橋市地方卸売市場</h3><p>市場ならではの活気と、魚介や青果を使った食事を楽しめるスポット。営業日や店舗情報を確認して訪問を。</p><a class="card-link" href="https://www.funabashi-ichiba.jp/" target="_blank" rel="noopener">市場公式サイトを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E5%A0%B4%E5%8D%B8%E5%A3%B2%E5%A0%B4%E6%A3%9F.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+        <article class="card"><div class="card-img food-2" role="img" aria-label="船橋三番瀬の海辺"></div><div class="card-body"><div class="tag">FISHERMEN'S MARKET</div><h3>船橋漁港の朝市</h3><p>漁港の雰囲気と地元の海の幸に出会える朝市。開催日や出店内容は公式情報でご確認ください。</p><a class="card-link" href="https://www.funabashi-cc.com/asamarket/" target="_blank" rel="noopener">朝市の案内を見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:%E8%88%B9%E6%A9%8B%E5%B8%82%E4%B8%89%E7%95%AA%E7%80%AC%E6%B5%B7%E6%B5%9C%E5%85%AC%E5%9C%92_-_panoramio.jpg" target="_blank" rel="noopener">写真：三番瀬海浜公園の海辺（漁港の写真ではありません）</a></div></article>
+        <article class="card"><div class="card-img food-3" role="img" aria-label="木になった日本梨"></div><div class="card-body"><div class="tag">LOCAL SPECIALTY</div><h3>船橋の梨・ふなばしセレクション</h3><p>みずみずしい梨や地元の魅力が詰まった認証品をチェック。旬の時期や販売場所も確認できます。</p><a class="card-link" href="https://www.city.funabashi.lg.jp/shisei/keizai/002/p001935.html" target="_blank" rel="noopener">市の認証品紹介を見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:Nashi_pear_(Pyrus_pyrifolia)_on_tree.JPG" target="_blank" rel="noopener">写真：日本梨（船橋産と特定された写真ではありません）／Wikimedia Commons</a></div></article>
+        <article class="card"><div class="card-img food-4" role="img" aria-label="ららぽーとTOKYO-BAY"></div><div class="card-body"><div class="tag">RESTAURANTS</div><h3>ららぽーとTOKYO-BAY</h3><p>さまざまなジャンルのレストランやカフェが集まる大型商業施設。食事や休憩にも便利です。</p><a class="card-link" href="https://mitsui-shopping-park.com/gourmet/lalaport/tokyo-bay/" target="_blank" rel="noopener">公式グルメガイドを見る ↗</a><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:LaLaport_TOKYO-BAY.jpg" target="_blank" rel="noopener">写真：Wikimedia Commons（作者・ライセンス）</a></div></article>
+      </div>
+    </section>
+    <section class="facts-section" id="facts">
+      <div class="section-head"><div><div class="kicker">FUNABASHI TRIVIA</div><h2>知ると楽しい、船橋の豆知識。</h2></div></div>
+      <p class="section-lead">観光の前に知っておきたい、船橋の歴史や自然、地元の味にまつわる小話です。</p>
+      <div class="facts">
+        <article class="fact"><span class="fact-number">01</span><h3>「船橋」という地名の由来</h3><p>地名の由来には、かつて川に舟を並べて橋のように渡ったという説があります。船橋の名前は鎌倉時代の記録にも登場します。</p><a href="https://www.city.funabashi.lg.jp/shisei/keikaku/004/p008836.html" target="_blank" rel="noopener">船橋市の歴史を読む ↗</a></article>
+        <article class="fact"><span class="fact-number">02</span><h3>三番瀬は東京湾の大切な干潟</h3><p>三番瀬は多くの生きものが暮らす浅い海。潮の満ち引きや季節によって、干潟ならではの景色に出会えます。</p><a href="https://www.sambanze.jp/about/" target="_blank" rel="noopener">三番瀬について ↗</a></article>
+        <article class="fact"><span class="fact-number">03</span><h3>船橋は梨の産地</h3><p>船橋では梨の栽培が盛んで、夏から秋にかけて直売所などで旬の味を楽しめます。販売時期は品種や農園によって異なります。</p><a href="https://www.city.funabashi.lg.jp/shisei/keikaku/004/p008833.html" target="_blank" rel="noopener">船橋市の梨情報 ↗</a></article>
+        <article class="fact"><span class="fact-number">04</span><h3>船橋大神宮は「意富比神社」</h3><p>船橋大神宮の正式名称は意富比神社（おおひじんじゃ）。地域の人々に親しまれてきた、船橋を代表する神社のひとつです。</p><a href="https://www.city.funabashi.lg.jp/kurashi/bunka/0004/0004/p011119.html" target="_blank" rel="noopener">市の文化財情報 ↗</a></article>
+        <article class="fact"><span class="fact-number">05</span><h3>アンデルセン公園は童話作家にちなんだ名前</h3><p>公園の名はデンマークの童話作家ハンス・クリスチャン・アンデルセンにちなみます。風車や花壇など、デンマークを感じる風景も魅力です。</p><a href="https://www.park-funabashi.or.jp/and/" target="_blank" rel="noopener">公園公式サイト ↗</a></article>
       </div>
     </section>
     <section class="map-section" id="map"><div class="map-inner"><div class="section-head"><div><div class="kicker">MAP</div><h2>船橋を、地図で見る。</h2></div></div><div class="map-wrap"><iframe title="船橋市周辺の地図" src="https://www.openstreetmap.org/export/embed.html?bbox=139.9420%2C35.6580%2C140.0600%2C35.7540&amp;layer=mapnik&amp;marker=35.7010%2C139.9850" loading="lazy"></iframe></div><div class="map-note"><span>船橋駅周辺を中心に表示しています。</span><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=12/35.7010/139.9850" target="_blank" rel="noopener">大きな地図で見る ↗</a></div></div></section>
     <section class="banner" id="access"><div class="banner-content"><div class="kicker" style="color:white">SEE YOU IN FUNABASHI</div><h2>週末、船橋へ。</h2><a href="https://www.openstreetmap.org/?mlat=35.7010&amp;mlon=139.9850#map=12/35.7010/139.9850" target="_blank" rel="noopener">地図・アクセスを見る</a></div></section>
   </main>
-  <footer><a class="logo" href="#">FUNABASHI</a><p>施設情報は各公式サイトをご確認ください。<br>写真：Wikimedia Commons<br>© 2026 FUNABASHI CITY GUIDE</p></footer>
+  <footer><a class="logo" href="#">FUNABASHI</a><p>写真はリンク先のファイル情報・ライセンスをご確認ください。<br>施設情報は各公式サイトをご確認ください。<br>© 2026 FUNABASHI CITY GUIDE</p></footer>
 </body>
 </html>
